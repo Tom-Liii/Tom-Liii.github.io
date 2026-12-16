@@ -35,14 +35,14 @@ redirect_from:
     - Leverageg large language models (LLMs) and supervised learning. Ideally, the project will also contribute to the open-source PRTS Arknights database.
 
 - Lightweight 3D Gaussian Splatting (*Jun. 2024 - Nov. 2024, Research Internship*)
-  - *Now under paper review*
+  - *Paper accepted*
   - School of Computer Science and Engineering, South China University of Technology
   - Supervisor: [Professor Yongwei NIE](https://nieyongwei.net/)
   - Duties includes: 
     - Literature review
     - Algorithm implementation
     - Paper writing
-  - First-author paper "Compact 3D Gaussian Splatting via Adaptive Post-Training Gaussian Merging" is under review at Computer Graphics Forum (major revision)
+  - First-author paper "Compact 3D Gaussian Splatting via Adaptive Post-Training Gaussian Merging" is accepted by Computer Graphics Forum
 
 - Real-Time Uncertainty Estimation in Endoscopic Submucosal Dissection (*Jun. 2023 - Aug. 2023, Research Internship*)
   - Department of Computer Science and Engineering, The Chinese University of Hong Kong

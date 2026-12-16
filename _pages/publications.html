@@ -5,32 +5,8 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<h2>Compact 3D Gaussian Splatting via Adaptive Post-Training Gaussian Merging</h2>
+<p><strong>Heming Li</strong>, Yongwei Nie, Fei Ma, and Fei Richard Yu.<br><em>Computer Graphics Forum</em>, accepted, 2026.</p>
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<h2><a href="https://doi.org/10.1111/cgf.70506">DenseSMPLify: 3D Human Body Parametric Reconstruction Using Pixel-Aligned Dense Normal Maps</a></h2>
+<p>Zhaobo Zhang, <strong>Heming Li</strong>, Yongwei Nie, Chuhua Xian, and Guiqing Li.<br><em>Computer Graphics Forum</em>, 2026.</p>
