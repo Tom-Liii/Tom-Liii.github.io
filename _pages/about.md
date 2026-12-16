@@ -6,17 +6,19 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Hi there, this is Heming LI, Tom. I graduated from the Department of Computer Science and Engineering, The Chinese University of Hong Kong, majoring in ***computer science***. I am pursuing an MPhil in Robotics and Autonomous Systems at the Hong Kong University of Science and Technology (Guangzhou), with expected graduation in July 2027. My current research topic is ***AI-generated image detection***, and I have a keen interest in pursuing a career in the field of ***computer vision***. My experience in 3D vision includes 3D Gaussian splatting and 3D mesh reconstruction, especially human mesh recovery.
+Hello! My name is Heming LI, and I also go by Tom. I am currently pursuing an MPhil in Robotics and Autonomous Systems at the Hong Kong University of Science and Technology (Guangzhou), with an expected graduation date of July 2027. I previously graduated from the Department of Computer Science and Engineering at The Chinese University of Hong Kong, where I majored in Computer Science.
+
+My current research focuses on **AI-generated image detection**, and I hope to pursue a research career in **computer vision**. I have also worked on several topics in 3D vision, including 3D Gaussian Splatting and 3D mesh reconstruction, with a particular focus on human mesh recovery.
 
 ---
 
-Previously, I worked as a Research Assistant at the Hong Kong University of Science and Technology (Guangzhou), under the supervision of [Prof. Lei ZHU](https://sites.google.com/site/indexlzhu/home), and [Mr. Shuaibo LI](https://scholar.google.com/citations?user=OENYXtsAAAAJ&hl=zh-CN).
+Previously, I worked as a Research Assistant at the Hong Kong University of Science and Technology (Guangzhou) under the supervision of [Prof. Lei ZHU](https://sites.google.com/site/indexlzhu/home) and [Mr. Shuaibo LI](https://scholar.google.com/citations?user=OENYXtsAAAAJ&hl=zh-CN).
 
 ---
 
-In addition to my academic endeavors, I am passionate about sports, anime and cooking, and you can learn more about me on [Beyond Academia](https://tom-liii.github.io//beyondAcademia/).
+Outside of academia, I enjoy sports, anime, and cooking. You can learn more about my personal interests on [Beyond Academia](https://tom-liii.github.io//beyondAcademia/).
 
-Feel free to explore my projects and passions, or contact me if you’d like to collaborate or discuss exciting computer vision challenges or chat about my favorite interests.
+Please feel free to explore my work and interests. I would be happy to connect with anyone interested in exchanging research ideas, exploring potential collaborations, or simply chatting about shared interests.
 
 ---
 ## Research Interests
