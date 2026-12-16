@@ -34,4 +34,5 @@ Please feel free to explore my work and interests. I would be happy to connect w
 
 ## Selected Publication
 
-Zhaobo Zhang, **Heming Li**, Yongwei Nie, Chuhua Xian, and Guiqing Li. [DenseSMPLify: 3D Human Body Parametric Reconstruction Using Pixel-Aligned Dense Normal Maps](https://doi.org/10.1111/cgf.70506). *Computer Graphics Forum*, 2026.
+<h2><a href="https://doi.org/10.1111/cgf.70506">DenseSMPLify: 3D Human Body Parametric Reconstruction Using Pixel-Aligned Dense Normal Maps</a></h2>
+<p>Zhaobo Zhang, <strong>Heming Li</strong>, Yongwei Nie, Chuhua Xian, and Guiqing Li.<br><em>Computer Graphics Forum</em>, 2026.</p>
