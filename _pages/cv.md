@@ -22,6 +22,11 @@ redirect_from:
 - AI-Generated Image Detection (*Dec. 2025 - present, MPhil Thesis*)
   - Robotics and Autonomous Systems, Hong Kong University of Science and Technology (Guangzhou)
   - Supervisor: [Professor Lei ZHU](https://sites.google.com/site/indexlzhu/home); Mentor: [Mr. Shuaibo LI](https://scholar.google.com/citations?user=OENYXtsAAAAJ&hl=zh-CN)
+  - Research on reinforcement-learning-guided data reconstruction for AI-generated image detection
+
+- Diffusion-based Image Restoration (*Dec. 2024 - Aug. 2025, Research Assistant*)
+  - Hong Kong University of Science and Technology (Guangzhou)
+  - Researched image restoration algorithms and constructed datasets for an enterprise collaboration
 
 - Data-Driven Understanding and Predicting Character Tier in Arknights (*Nov. 2024 - present, Part-Time Research Internship*)
   - Delft University of Technology and Austrian Institute of Technology
@@ -37,7 +42,7 @@ redirect_from:
     - Literature review
     - Algorithm implementation
     - Paper writing
-  - Paper now submitted to ACM Multimedia 2025 and is under review
+  - First-author paper "Compact 3D Gaussian Splatting via Adaptive Post-Training Gaussian Merging" is under review at Computer Graphics Forum (major revision)
 
 - Real-Time Uncertainty Estimation in Endoscopic Submucosal Dissection (*Jun. 2023 - Aug. 2023, Research Internship*)
   - Department of Computer Science and Engineering, The Chinese University of Hong Kong
@@ -49,6 +54,10 @@ redirect_from:
 
 - Neural Text-to-Speech System for Personalized Voice Synthesis (*Nov. 2022 - May 2023, Student Helper*)
   - Department of Electronic Engineering, The Chinese University of Hong Kong  
+
+## Publications
+
+Zhaobo Zhang, **Heming Li**, Yongwei Nie, Chuhua Xian, and Guiqing Li. [DenseSMPLify: 3D Human Body Parametric Reconstruction Using Pixel-Aligned Dense Normal Maps](https://doi.org/10.1111/cgf.70506). *Computer Graphics Forum*, 2026.
 
 ## Skills
 - Python
