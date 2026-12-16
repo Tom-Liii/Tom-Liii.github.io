@@ -25,6 +25,7 @@ Please feel free to explore my work and interests. I would be happy to connect w
 **My research interests include:**
 - Computer Vision
   - 3D Reconstruction using Gaussian Splatting
+  - 3D Human Mesh Recovery
   - 2D Generation using Diffusion Models
   - AI-Generated Image Detection
   - Reinforcement Learning for Diffusion Models
